@@ -42,3 +42,6 @@ __pycache__/
 *.bak-*
 *.backup
 .DS_Store
+
+# Backups locais
+backup-studybuddy-*/
