@@ -1,0 +1,44 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+.pytest_cache/
+.DS_Store
+
+# Local environment and secrets
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Backups
+*.bak
+*.bak-*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Backups e arquivos temporários
+*.bak
+*.bak-*
+*.backup
+.DS_Store
