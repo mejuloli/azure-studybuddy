@@ -539,6 +539,44 @@ for column, icon, name, description in features:
         )
 
 
+
+# AUTOMATION FEATURE
+st.markdown("""
+<div style="
+    background: #F0EDE6;
+    border: 1px solid #DED9CE;
+    border-radius: 10px;
+    padding: 22px 25px;
+    margin-top: 22px;
+">
+    <div style="
+        font-size: 10px;
+        letter-spacing: 2px;
+        color: #957D68;
+        margin-bottom: 12px;
+    ">
+        04 / AUTOMATION LAB
+    </div>
+    <div style="
+        font-family: Georgia, serif;
+        font-size: 25px;
+        color: #252D45;
+        margin-bottom: 8px;
+    ">
+        Da ideia ao fluxo de trabalho.
+    </div>
+    <div style="
+        font-size: 13px;
+        color: #666C78;
+        line-height: 1.7;
+    ">
+        Descreva um processo e use a opção
+        Planejar automação para explorar etapas,
+        regras de negócio e possíveis integrações.
+    </div>
+</div>
+""", unsafe_allow_html=True)
+
 # ─────────────────────────────────────────────
 # ÁREA DE ESTUDO
 # ─────────────────────────────────────────────
@@ -558,7 +596,7 @@ example = (
 with st.form("study_form"):
     task = st.radio(
         "O que vamos fazer hoje?",
-        ["Resumir", "Explicar", "Criar perguntas"],
+        ["Resumir", "Explicar", "Criar perguntas", "Planejar automação"],
         horizontal=True,
     )
 

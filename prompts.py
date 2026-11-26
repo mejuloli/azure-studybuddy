@@ -1,6 +1,15 @@
 """Prompts simples, separados da interface para facilitar o estudo."""
 
 TASKS = {
+    "Planejar automação": (
+        "Analise o processo descrito e proponha um fluxo de automação. "
+        "Organize a resposta em: objetivo, gatilho, dados de entrada, "
+        "etapas do fluxo, condições, tratamento de erros e resultado esperado. "
+        "Sugira conectores do Microsoft Power Automate quando fizer sentido, "
+        "mas indique que são sugestões a validar. "
+        "Não afirme que a automação foi executada ou integrada. "
+        "Se faltarem informações, liste as perguntas necessárias."
+    ),
     "Resumir": "Resuma o texto em português, usando até 5 tópicos objetivos. Não invente fatos.",
     "Explicar": "Explique o texto em português, de forma didática e acessível para quem está aprendendo. Inclua um exemplo simples quando possível.",
     "Criar perguntas": "Crie 5 perguntas de estudo sobre o texto em português e apresente um gabarito separado. Baseie-se somente no conteúdo fornecido.",
